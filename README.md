@@ -124,6 +124,8 @@ Os dados estão sob licença [Creative Commons Atribuição 4.0 Internacional (C
 
 ## Como citar
 
+Versão 1.0.0, DOI [10.5281/zenodo.24912227](https://doi.org/10.5281/zenodo.24912227).
+
 ```bibtex
 @dataset{oliveira2026base,
   author    = {Cacho de Oliveira, Letícia},
@@ -132,7 +134,7 @@ Os dados estão sob licença [Creative Commons Atribuição 4.0 Internacional (C
   year      = {2026},
   publisher = {Zenodo},
   version   = {1.0.0},
-  doi       = {10.5281/zenodo.XXXXXXX},
+  doi       = {10.5281/zenodo.24912227},
   url       = {https://github.com/leticiacacho16-prog/base-comportamento-animais-domesticos}
 }
 ```
