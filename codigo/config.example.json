@@ -1,0 +1,69 @@
+{
+  "_leia_isto": [
+    "Copie este arquivo para config.json e preencha rtsp_url (usuario, senha e IP da camera)",
+    "e, se quiser alertas, telegram_token e telegram_chat_id. Nao publique o config.json.",
+    "As tres chaves tambem podem vir das variaveis de ambiente RTSP_URL, TELEGRAM_TOKEN e TELEGRAM_CHAT_ID.",
+    "Chaves omitidas assumem o valor padrao do pet_monitoring_v2.py."
+  ],
+
+  "rtsp_url": "rtsp://USUARIO:SENHA@IP_DA_CAMERA:554/onvif1",
+  "telegram_token": "",
+  "telegram_chat_id": "",
+
+  "modelo": "yolo12s.pt",
+  "frame_width": 1280,
+  "frame_height": 720,
+  "write_fps": 10,
+
+  "yolo_interval": 0.6,
+  "yolo_imgsz": 640,
+  "conf_presenca": 0.40,
+  "conf_especie": 0.55,
+  "margem_borda": 8,
+
+  "speed_window": 2,
+  "moving_speed_threshold": 60.0,
+  "still_speed_threshold": 20.0,
+  "min_amostras_andando": 2,
+  "box_memory_seconds": 0.8,
+  "track_max_dist": 320,
+  "track_memory_seconds": 3.0,
+  "min_detection_frames": 4,
+
+  "aspect_alongado": 1.6,
+  "aspect_compacto": 1.1,
+
+  "zonas": {
+    "sofa": [760, 170, 1275, 640],
+    "bed": [170, 370, 510, 540]
+  },
+  "zona_comportamento": {
+    "sofa": "proibido",
+    "bed": "permitido"
+  },
+  "interaction_threshold": 0.10,
+
+  "no_detection_timeout": 15.0,
+  "txt_write_interval": 0.5,
+  "saida": "gravacoes",
+
+  "mostrar_tela": true,
+  "escala_tela": 0.75,
+  "evento_min_s": 1.0,
+
+  "cor": {
+    "lar_min": 0.30,
+    "esc_min": 0.45,
+    "V_max_escuro": 130,
+    "lap_min_claro": 575,
+    "fundo_lap": 60,
+    "fundo_S": 25,
+    "especie_alaranjado": "cat",
+    "especie_escuro": "dog",
+    "especie_claro_textura_alta": "dog",
+    "especie_claro_textura_baixa": "cat"
+  },
+
+  "alert_cooldown": 30.0,
+  "sqlite_path": "events.db"
+}

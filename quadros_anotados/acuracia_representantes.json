@@ -1,0 +1,21 @@
+{
+ "n": 38,
+ "det": 38,
+ "esp": 24,
+ "post": 16,
+ "postn": 38,
+ "mE": {
+  "cat->dog": 12,
+  "dog->dog": 11,
+  "cat->cat": 13,
+  "dog->cat": 2
+ },
+ "mP": {
+  "deitado->deitado": 10,
+  "deitado->sentado": 11,
+  "sentado->deitado": 1,
+  "sentado->sentado": 6,
+  "andando->sentado": 9,
+  "andando->deitado": 1
+ }
+}

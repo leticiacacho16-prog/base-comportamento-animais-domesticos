@@ -1,0 +1,5 @@
+timestamp,datetime,class,confidence,x1,y1,x2,y2,window_x1,window_y1,window_x2,window_y2,interaction_object,interaction_label,action,verdict
+1790523647.814,2026-09-27 12:40:47.814,dog,0.6296,583,125,799,259,291,62,399,129,sofa,dog_on_sofa,lying,proibido
+1790523648.424,2026-09-27 12:40:48.424,dog,0.6296,583,125,799,259,291,62,399,129,sofa,dog_on_sofa,lying,proibido
+1790523648.984,2026-09-27 12:40:48.984,dog,0.6296,583,125,799,259,291,62,399,129,sofa,dog_on_sofa,lying,proibido
+1790523649.582,2026-09-27 12:40:49.581,dog,0.6296,583,125,799,259,291,62,399,129,sofa,dog_on_sofa,lying,proibido

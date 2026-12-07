@@ -1,0 +1,21 @@
+{
+ "_nota": "Rotulos dos grupos de trechos EM MOVIMENTO, atribuidos por inspecao visual do quadro representante. 'descartar' marca grupos em que a caixa nao esta sobre nenhum animal ou esta sobre uma pessoa.",
+ "dog": {
+  "1": {"especie": "cat", "postura": "andando", "obs": "gato branco andando, lido como cachorro"},
+  "2": {"especie": "dog", "postura": "andando", "obs": "dachshund entrando no tunel"},
+  "3": {"especie": "cat", "postura": "andando", "obs": "gato branco andando, lido como cachorro"},
+  "4": {"especie": null,  "postura": null,      "obs": "caixa sobre pano no chao, sem animal dentro"},
+  "5": {"especie": "dog", "postura": "andando", "obs": "dachshund andando"},
+  "6": {"especie": "dog", "postura": "andando", "obs": "dachshund andando junto do poodle"},
+  "7": {"especie": null,  "postura": null,      "obs": "caixa sobre a cama vazia, animal fora dela"},
+  "8": {"especie": "cat", "postura": "andando", "obs": "gato laranja subindo, lido como cachorro"}
+ },
+ "cat": {
+  "1": {"especie": null,  "postura": null,      "obs": "caixa sobre a cama vazia"},
+  "2": {"especie": "cat", "postura": "andando", "obs": "gato branco andando"},
+  "3": {"especie": null,  "postura": null,      "obs": "caixa sobre o tronco de uma pessoa"},
+  "4": {"especie": "cat", "postura": "andando", "obs": "gato laranja em movimento na borda"},
+  "5": {"especie": "cat", "postura": "andando", "obs": "gato branco se movendo sobre a manta"},
+  "6": {"especie": "cat", "postura": "andando", "obs": "gato branco no canto superior, truncado"}
+ }
+}

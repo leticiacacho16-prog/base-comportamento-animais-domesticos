@@ -1,0 +1,10 @@
+timestamp,datetime,class,confidence,x1,y1,x2,y2,window_x1,window_y1,window_x2,window_y2,interaction_object,interaction_label,action,verdict
+1790516492.933,2026-09-27 10:41:32.932,dog,0.6725,835,13,1109,316,417,6,554,158,sofa,dog_on_sofa,still,proibido
+1790516493.504,2026-09-27 10:41:33.503,dog,0.6725,835,13,1109,316,417,6,554,158,sofa,dog_on_sofa,still,proibido
+1790516494.073,2026-09-27 10:41:34.072,dog,0.8997,790,1,1047,309,395,0,523,154,sofa,dog_on_sofa,still,proibido
+1790516494.610,2026-09-27 10:41:34.609,dog,0.8997,790,1,1047,309,395,0,523,154,sofa,dog_on_sofa,still,proibido
+1790516495.213,2026-09-27 10:41:35.212,dog,0.8997,790,1,1047,309,395,0,523,154,sofa,dog_on_sofa,still,proibido
+1790516495.810,2026-09-27 10:41:35.809,dog,0.8997,790,1,1047,309,395,0,523,154,sofa,dog_on_sofa,still,proibido
+1790516496.410,2026-09-27 10:41:36.410,dog,0.8997,790,1,1047,309,395,0,523,154,sofa,dog_on_sofa,still,proibido
+1790516496.997,2026-09-27 10:41:36.996,dog,0.8997,790,1,1047,309,395,0,523,154,sofa,dog_on_sofa,still,proibido
+1790516497.533,2026-09-27 10:41:37.532,dog,0.8997,790,1,1047,309,395,0,523,154,sofa,dog_on_sofa,crouching,proibido

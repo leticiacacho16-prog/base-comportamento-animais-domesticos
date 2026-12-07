@@ -1,0 +1,7 @@
+timestamp,datetime,class,confidence,x1,y1,x2,y2,window_x1,window_y1,window_x2,window_y2,interaction_object,interaction_label,action,verdict
+1782683298.707,2026-06-28 18:48:18.707,dog,0.5520,927,49,1029,185,463,24,514,92,sofa,dog_on_sofa,still,proibido
+1782683298.707,2026-06-28 18:48:18.707,cat,0.4491,926,49,1029,185,463,24,514,92,sofa,cat_on_sofa,still,proibido
+1782683299.305,2026-06-28 18:48:19.304,dog,0.5520,927,49,1029,185,463,24,514,92,sofa,dog_on_sofa,still,proibido
+1782683299.305,2026-06-28 18:48:19.304,cat,0.4491,926,49,1029,185,463,24,514,92,sofa,cat_on_sofa,still,proibido
+1782683299.876,2026-06-28 18:48:19.875,dog,0.5520,927,49,1029,185,463,24,514,92,sofa,dog_on_sofa,still,proibido
+1782683299.876,2026-06-28 18:48:19.875,cat,0.4491,926,49,1029,185,463,24,514,92,sofa,cat_on_sofa,still,proibido

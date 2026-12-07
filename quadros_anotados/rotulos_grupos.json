@@ -1,0 +1,35 @@
+{
+ "_nota": "Rotulos atribuidos por inspecao visual do quadro representante de cada grupo. especie = o que o animal realmente e; postura = o que ele esta fazendo. 'detectado' e o que o YOLO de referencia dissera.",
+ "dog": {
+  "1":  {"detectado": "dog", "especie": "cat", "postura": "deitado",  "obs": "gato laranja na borda inferior, truncado"},
+  "2":  {"detectado": "dog", "especie": "dog", "postura": "deitado",  "obs": "dachshund na caminha"},
+  "3":  {"detectado": "dog", "especie": "cat", "postura": "deitado",  "obs": "gato laranja na borda inferior"},
+  "4":  {"detectado": "dog", "especie": "dog", "postura": "deitado",  "obs": "poodle esticado no sofa"},
+  "5":  {"detectado": "dog", "especie": "dog", "postura": "em_pe",    "obs": "dachshund parado de pe ao fundo"},
+  "6":  {"detectado": "dog", "especie": "dog", "postura": "em_pe",    "obs": "poodle de pe, cabeca baixa no tapete"},
+  "7":  {"detectado": "dog", "especie": "dog", "postura": "deitado",  "obs": "dachshund enrolado na caminha"},
+  "8":  {"detectado": "dog", "especie": "cat", "postura": "deitado",  "obs": "gato laranja na borda inferior"},
+  "9":  {"detectado": "dog", "especie": "dog", "postura": "em_pe",    "obs": "dachshund parado de pe"},
+  "10": {"detectado": "dog", "especie": "cat", "postura": "deitado",  "obs": "gato laranja na borda inferior"},
+  "11": {"detectado": "dog", "especie": "dog", "postura": "sentado",  "obs": "dachshund sentado ereto na caminha"},
+  "12": {"detectado": "dog", "especie": "dog", "postura": "em_pe",    "obs": "dachshund de pe sobre o tapete"},
+  "13": {"detectado": "dog", "especie": "cat", "postura": "em_pe",    "obs": "gato branco de pe; quadro tem pessoa"},
+  "14": {"detectado": "dog", "especie": "cat", "postura": "deitado",  "obs": "gato laranja na borda inferior"}
+ },
+ "cat": {
+  "1":  {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja deitado na borda inferior"},
+  "2":  {"detectado": "cat", "especie": "cat", "postura": "sentado",  "obs": "gato branco sentado ereto no tapete"},
+  "3":  {"detectado": "cat", "especie": "dog", "postura": "deitado",  "obs": "poodle deitado no sofa marrom"},
+  "4":  {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja deitado"},
+  "5":  {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja deitado"},
+  "6":  {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja deitado"},
+  "7":  {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja deitado sobre a manta azul"},
+  "8":  {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja deitado"},
+  "9":  {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja deitado"},
+  "10": {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja, corpo cortado pela borda"},
+  "11": {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja sobre a manta azul"},
+  "12": {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja deitado"},
+  "13": {"detectado": "cat", "especie": "cat", "postura": "deitado",  "obs": "gato laranja deitado"},
+  "14": {"detectado": "cat", "especie": "dog", "postura": "deitado",  "obs": "poodle deitado no sofa marrom"}
+ }
+}

@@ -1,0 +1,5 @@
+timestamp,datetime,class,confidence,x1,y1,x2,y2,window_x1,window_y1,window_x2,window_y2,interaction_object,interaction_label,action,verdict
+1782684585.945,2026-06-28 19:09:45.944,cat,0.5154,833,165,930,262,416,82,465,131,sofa,cat_on_sofa,still,proibido
+1782684586.459,2026-06-28 19:09:46.458,cat,0.5154,833,165,930,262,416,82,465,131,sofa,cat_on_sofa,still,proibido
+1782684587.003,2026-06-28 19:09:47.002,cat,0.5154,833,165,930,262,416,82,465,131,sofa,cat_on_sofa,still,proibido
+1782684587.795,2026-06-28 19:09:47.794,cat,0.5154,833,165,930,262,416,82,465,131,sofa,cat_on_sofa,still,proibido

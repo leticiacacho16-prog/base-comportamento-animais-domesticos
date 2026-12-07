@@ -1,0 +1,19 @@
+{
+ "_nota": "Rotulo de cada grupo de deteccoes claras, atribuido por inspecao visual do quadro representante. Separa o poodle (cao branco) do gato branco, que a cor sozinha nao distingue.",
+ "1":  {"especie": "dog", "obs": "poodle sentado no sofa marrom"},
+ "2":  {"especie": "dog", "obs": "poodle esticado no sofa marrom"},
+ "3":  {"especie": "dog", "obs": "poodle de pe junto ao tapete"},
+ "4":  {"especie": "cat", "obs": "gato branco na beirada do sofa"},
+ "5":  {"especie": "dog", "obs": "poodle de pe ao lado do tapete"},
+ "6":  {"especie": "dog", "obs": "poodle sentado na borda da cama"},
+ "7":  {"especie": "cat", "obs": "gato branco sobre a cadeira ao fundo"},
+ "8":  {"especie": "cat", "obs": "gato branco sobre a cadeira ao fundo"},
+ "9":  {"especie": "cat", "obs": "gato branco andando no piso"},
+ "10": {"especie": "cat", "obs": "gato branco junto da caminha"},
+ "11": {"especie": "dog", "obs": "poodle de pe no sofa"},
+ "12": {"especie": "dog", "obs": "poodle sentado no sofa"},
+ "13": {"especie": "dog", "obs": "poodle enrolado no sofa"},
+ "14": {"especie": "dog", "obs": "poodle sobre a cama cinza"},
+ "15": {"especie": "cat", "obs": "gato branco sobre a cadeira ao fundo"},
+ "16": {"especie": "dog", "obs": "poodle andando no sofa"}
+}

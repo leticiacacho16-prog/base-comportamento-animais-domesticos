@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------
+#  Segredos — NUNCA versionar
+# ---------------------------------------------------------------
+config.json
+*.env
+.env
+credenciais*
+token*
+
+# ---------------------------------------------------------------
+#  Material que NÃO integra a base publicada
+# ---------------------------------------------------------------
+*.avi                 # gravações originais íntegras
+*.db                  # banco de eventos
+gravacoes/
+gravacoes_*/
+logs_*/
+varredura/
+recortes_brutos/
+
+# ---------------------------------------------------------------
+#  Pesos de modelo (baixados automaticamente, pesados)
+# ---------------------------------------------------------------
+*.pt
+*.onnx
+
+# ---------------------------------------------------------------
+#  Ambiente Python
+# ---------------------------------------------------------------
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------
+#  Sistema operacional e editor
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+._*
+quadros_anotados/excluidos_contem_pessoa/

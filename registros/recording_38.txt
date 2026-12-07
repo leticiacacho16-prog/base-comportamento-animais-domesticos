@@ -1,0 +1,4 @@
+timestamp,datetime,class,confidence,x1,y1,x2,y2,window_x1,window_y1,window_x2,window_y2,interaction_object,interaction_label,action,verdict
+1790520323.478,2026-09-27 11:45:23.478,dog,0.5110,480,586,621,716,240,293,310,358,,,still,
+1790520323.998,2026-09-27 11:45:23.998,dog,0.5110,480,586,621,716,240,293,310,358,,,still,
+1790520324.512,2026-09-27 11:45:24.511,dog,0.5110,480,586,621,716,240,293,310,358,,,still,

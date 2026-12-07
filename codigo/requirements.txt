@@ -1,0 +1,6 @@
+ultralytics>=8.3.78
+opencv-python
+numpy
+pillow
+requests
+streamlit
