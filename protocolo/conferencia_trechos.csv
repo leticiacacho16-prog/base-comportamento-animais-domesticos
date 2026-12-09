@@ -69,7 +69,7 @@ id_trecho,video_origem,t_inicio_s,t_fim_s,conjuntos_v1_0_0,animais_em_cena,espec
 68,recording_22.avi,23.5,29.5,03+05+11,gato laranja,nao,deitado,sim,nao,sem cao: so o gato laranja (03 -> 02)
 69,recording_22.avi,46.0,52.0,03+06,dachshund+gato laranja,sim,andando,sim,nao,
 70,recording_22.avi,46.0,50.5,09,dachshund+gato laranja,sim,andando,sim,nao,
-71,recording_22.avi,47.5,52.0,12,dachshund+gato laranja,nao,andando(cao),nao,nao,conj 12 gatos andando: quem anda e o dachshund; o gato laranja esta deitado
+71,recording_22.avi,47.5,52.0,12,dachshund+gato laranja,nao,andando(cao),sim,nao,conj 12 gatos andando: quem anda e o dachshund; o gato laranja esta deitado
 72,recording_23.avi,4.0,30.5,02+05+11,gato laranja,sim,deitado,sim,nao,gato truncado na borda inferior
 73,recording_24.avi,0.0,5.0,03+06+09,poodle+gato laranja,sim,andando,sim,nao,poodle anda ao fundo; gato laranja na borda inferior
 74,recording_25.avi,1.0,5.0,01+06+09,poodle+gato laranja,nao,andando,sim,nao,conj 01 so cachorro mas gato laranja na borda inferior
@@ -87,45 +87,45 @@ id_trecho,video_origem,t_inicio_s,t_fim_s,conjuntos_v1_0_0,animais_em_cena,espec
 86,recording_28.avi,72.0,76.0,06+09,poodle+gato laranja,sim,andando,sim,nao,
 87,recording_28.avi,73.0,80.0,05+11,gato laranja+poodle,sim,deitado,sim,nao,
 88,recording_28.avi,77.5,83.5,04+07,poodle+gato laranja,sim,em_pe,sim,nao,
-89,recording_28.avi,81.5,85.5,06+12,poodle+gato laranja,nao,andando(cao),nao,nao,conj 12 gatos andando: quem anda e o poodle; gato laranja deitado
-90,recording_28.avi,87.0,91.0,03+06+12,poodle+gato laranja,nao,andando(cao),nao,nao,conj 12 gatos andando: quem anda e o poodle; gato laranja deitado
+89,recording_28.avi,81.5,85.5,06+12,poodle+gato laranja,nao,andando(cao),sim,nao,conj 12 gatos andando: quem anda e o poodle; gato laranja deitado
+90,recording_28.avi,87.0,91.0,03+06+12,poodle+gato laranja,nao,andando(cao),sim,nao,conj 12 gatos andando: quem anda e o poodle; gato laranja deitado
 91,recording_28.avi,94.0,111.5,03,poodle+gato laranja,sim,-,-,nao,cao e gato: correto
 92,recording_28.avi,94.0,108.0,05+11,gato laranja+poodle,sim,deitado,sim,nao,gato deitado na borda
-93,recording_28.avi,107.0,111.5,06+12,poodle+gato laranja,nao,andando(cao),nao,nao,conj 12 gatos andando: quem anda e o poodle
+93,recording_28.avi,107.0,111.5,06+12,poodle+gato laranja,nao,andando(cao),sim,nao,conj 12 gatos andando: quem anda e o poodle
 94,recording_28.avi,116.5,132.0,03+05+11,poodle+gato laranja,sim,deitado,sim,nao,gato deitado; poodle deita no colchao ao fundo
 95,recording_28.avi,129.0,133.0,06+12,poodle+gato laranja,nao,deitado,nao,nao,conj 12 gatos andando: ninguem anda; poodle deitado no colchao e gato deitado
 96,recording_28.avi,134.5,203.0,03+05+11,poodle+gato laranja,sim,deitado,sim,nao,gato deitado; poodle deitado/sentado ao fundo
 97,recording_28.avi,205.0,254.0,03,gato branco+poodle+gato laranja,sim,-,-,nao,cao e gato: correto
 98,recording_28.avi,205.0,220.5,06,gato branco+poodle+gato laranja,sim,andando,sim,nao,gato branco anda
 99,recording_28.avi,205.0,217.5,12,gato branco+poodle+gato laranja,sim,andando,sim,nao,gato branco anda
-100,recording_28.avi,208.5,214.0,09,gato branco+poodle+gato laranja,nao,andando(gato),nao,nao,conj 09 caes andando: quem anda e o gato branco; poodle deitado
-101,recording_28.avi,216.5,220.5,09,gato branco+poodle+gato laranja,nao,andando(gato),nao,nao,conj 09 caes andando: quem anda e o gato branco; poodle deitado
+100,recording_28.avi,208.5,214.0,09,gato branco+poodle+gato laranja,nao,andando(gato),sim,nao,conj 09 caes andando: quem anda e o gato branco; poodle deitado
+101,recording_28.avi,216.5,220.5,09,gato branco+poodle+gato laranja,nao,andando(gato),sim,nao,conj 09 caes andando: quem anda e o gato branco; poodle deitado
 102,recording_28.avi,218.5,254.0,05+11,gato laranja+gato branco+poodle,sim,deitado,sim,nao,gato laranja deitado; gato branco sai no inicio
 103,recording_28.avi,255.5,284.5,03,poodle+gato laranja,sim,-,-,nao,cao e gato: correto
 104,recording_28.avi,255.5,281.5,05+11,gato laranja+poodle,sim,deitado,sim,nao,
 105,recording_28.avi,278.5,284.5,06+12,gato laranja+poodle,sim,deitado,nao,nao,poodle sentado no colchao e gato deitado; ninguem anda
 106,recording_28.avi,293.5,332.5,03,dachshund+gato branco+poodle+gato laranja,sim,-,-,nao,cao e gato: correto
 107,recording_28.avi,293.5,304.0,06,dachshund+gato branco+poodle+gato laranja,sim,andando,sim,nao,dachshund e gato branco andam
-108,recording_28.avi,293.5,297.5,12,dachshund+poodle+gato laranja,nao,andando(cao),nao,nao,conj 12 gatos andando: quem anda e o dachshund; gatos parados
+108,recording_28.avi,293.5,297.5,12,dachshund+poodle+gato laranja,nao,andando(cao),sim,nao,conj 12 gatos andando: quem anda e o dachshund; gatos parados
 109,recording_28.avi,294.5,300.5,05+11,gato laranja+gato branco+poodle,sim,deitado,sim,nao,
-110,recording_28.avi,297.5,304.0,09,gato branco+poodle+gato laranja,nao,andando(gato),nao,nao,conj 09 caes andando: quem anda e o gato branco; poodle deitado
+110,recording_28.avi,297.5,304.0,09,gato branco+poodle+gato laranja,nao,andando(gato),sim,nao,conj 09 caes andando: quem anda e o gato branco; poodle deitado
 111,recording_28.avi,304.0,310.0,05+11,gato laranja+gato branco+poodle,sim,deitado,sim,nao,
 112,recording_28.avi,309.5,325.5,06,dachshund+gato branco+poodle+gato laranja,sim,andando,sim,nao,
 113,recording_28.avi,309.5,324.0,09,dachshund+gato branco+poodle+gato laranja,sim,andando,sim,nao,
-114,recording_28.avi,321.5,325.5,12,dachshund+poodle+gato laranja,nao,andando(cao),nao,nao,conj 12 gatos andando: quem anda e o dachshund
+114,recording_28.avi,321.5,325.5,12,dachshund+poodle+gato laranja,nao,andando(cao),sim,nao,conj 12 gatos andando: quem anda e o dachshund
 115,recording_28.avi,324.5,332.5,05+11,dachshund+poodle+gato laranja,sim,deitado,sim,nao,gato laranja deitado; dachshund anda e sai
 116,recording_28.avi,347.0,358.5,03+05+11,gato branco+poodle+gato laranja,sim,deitado,sim,nao,gato laranja deitado; gato branco anda ao fundo
 117,recording_28.avi,351.5,355.5,06+12,gato branco+poodle+gato laranja,sim,andando,sim,nao,gato branco anda
 118,recording_28.avi,362.5,370.0,03+06,gato branco+poodle+gato laranja,sim,andando,sim,nao,gato branco anda
-119,recording_28.avi,362.5,367.0,09,gato branco+poodle+gato laranja,nao,andando(gato),nao,nao,conj 09 caes andando: quem anda e o gato branco; poodle sentado
+119,recording_28.avi,362.5,367.0,09,gato branco+poodle+gato laranja,nao,andando(gato),sim,nao,conj 09 caes andando: quem anda e o gato branco; poodle sentado
 120,recording_28.avi,366.0,370.0,12,gato branco+poodle+gato laranja,sim,andando,sim,nao,gato branco anda
-121,recording_28.avi,373.0,383.0,03+06+09,gato branco+poodle+gato laranja,nao,andando(gato),nao,nao,conj 09 caes andando: quem anda e o gato branco; poodle deitado
-122,recording_28.avi,385.5,391.5,01+04+07,gato branco+poodle+gato laranja,nao,em_pe(gato),nao,nao,conj 01+04+07: ha dois gatos na cena; o animal de pe e o gato branco; poodle deitado
+121,recording_28.avi,373.0,383.0,03+06+09,gato branco+poodle+gato laranja,nao,andando(gato),sim,nao,conj 09 caes andando: quem anda e o gato branco; poodle deitado
+122,recording_28.avi,385.5,391.5,01+04+07,gato branco+poodle+gato laranja,nao,em_pe(gato),sim,nao,conj 01+04+07: ha dois gatos na cena; o animal de pe e o gato branco; poodle deitado
 123,recording_28.avi,405.0,411.0,03+05+11,gato branco+poodle+gato laranja,sim,deitado,sim,nao,gato branco deitado no tapete e gato laranja deitado
 124,recording_28.avi,412.5,418.5,03+05+11,gato branco+poodle+gato laranja,sim,deitado,sim,nao,
 125,recording_28.avi,422.5,433.0,03+06,gato branco+poodle+gato laranja,sim,andando,sim,nao,gato branco se desloca sobre o tapete brincando
-126,recording_28.avi,425.0,433.0,09,gato branco+poodle+gato laranja,nao,andando(gato),nao,nao,conj 09 caes andando: quem se move e o gato branco; poodle deitado
-127,recording_28.avi,439.5,443.5,03+06+09,gato branco+poodle+gato laranja,nao,andando(gato),nao,nao,conj 09 caes andando: quem se move e o gato branco brincando no tapete; poodle deitado
+126,recording_28.avi,425.0,433.0,09,gato branco+poodle+gato laranja,nao,andando(gato),sim,nao,conj 09 caes andando: quem se move e o gato branco; poodle deitado
+127,recording_28.avi,439.5,443.5,03+06+09,gato branco+poodle+gato laranja,nao,andando(gato),sim,nao,conj 09 caes andando: quem se move e o gato branco brincando no tapete; poodle deitado
 128,recording_28.avi,449.0,455.0,03+05+11,gato branco+poodle+gato laranja,sim,deitado,sim,nao,gato laranja deitado; gato branco brinca no tapete
 129,recording_28.avi,455.5,459.5,06+12,gato branco+poodle+gato laranja,sim,andando,sim,nao,gato branco se desloca no tapete
 130,recording_28.avi,456.5,466.5,03+05+11,gato branco+poodle+gato laranja,sim,deitado,sim,nao,gato branco deitado no tapete no fim; gato laranja deitado
@@ -141,7 +141,7 @@ id_trecho,video_origem,t_inicio_s,t_fim_s,conjuntos_v1_0_0,animais_em_cena,espec
 140,recording_36.avi,5.0,13.5,12,gato branco+gato laranja,sim,andando,sim,nao,gato branco anda
 141,recording_36.avi,32.5,36.5,03+06+12,gato branco+gato laranja,nao,sentado,nao,nao,gato branco sentado sobre a sacola; sem cao (03 -> 02); andando errado
 142,recording_36.avi,40.5,46.0,03+06,poodle+gato branco+gato laranja,sim,andando,sim,nao,poodle anda ao fundo
-143,recording_36.avi,40.5,45.0,12,poodle+gato branco+gato laranja,nao,andando(cao),nao,nao,conj 12 gatos andando: quem anda e o poodle; gato branco sentado
+143,recording_36.avi,40.5,45.0,12,poodle+gato branco+gato laranja,nao,andando(cao),sim,nao,conj 12 gatos andando: quem anda e o poodle; gato branco sentado
 144,recording_36.avi,59.5,63.5,03+06+12,gato branco+gato laranja,nao,andando,sim,nao,"sem cao: gato branco anda, gato laranja deitado (03 -> 02)"
 145,recording_36.avi,70.0,76.0,03+05+11,gato laranja,nao,deitado,sim,nao,sem cao: so o gato laranja (03 -> 02)
 146,recording_39.avi,0.0,3.0,03+06+09,poodle+gato laranja,sim,andando,sim,nao,poodle anda; gato laranja truncado na borda
@@ -154,7 +154,7 @@ id_trecho,video_origem,t_inicio_s,t_fim_s,conjuntos_v1_0_0,animais_em_cena,espec
 153,recording_47.avi,8.0,28.5,04+07,dachshund+poodle,sim,em_pe,sim,nao,dachshund de pe/andando ao fundo
 154,recording_47.avi,29.0,36.5,06+09,dachshund+poodle,sim,andando,sim,nao,
 155,recording_49.avi,0.0,3.5,01+06+09,poodle,sim,andando,sim,nao,
-156,recording_50.avi,0.0,4.5,03+06+12,poodle,nao,andando(cao),nao,nao,conj 12 gatos andando: quem anda e o poodle; nenhum gato visivel
+156,recording_50.avi,0.0,4.5,03+06+12,poodle,nao,andando(cao),sim,nao,conj 12 gatos andando: quem anda e o poodle; nenhum gato visivel
 157,recording_51.avi,0.0,2.5,01+06+09,poodle,sim,andando,sim,nao,
 158,recording_53.avi,3.5,14.0,01+06+09,dachshund,sim,andando,sim,nao,
 159,recording_61.avi,3.0,7.5,01+06+09,dachshund,sim,andando,sim,nao,

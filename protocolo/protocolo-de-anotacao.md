@@ -66,10 +66,10 @@ Os 191 trechos distintos da versão 1.0.0 foram conferidos visualmente, um a um,
 | Dimensão | Trechos | Corretos | Corrigidos ou retirados |
 |---|---:|---:|---:|
 | Espécie | 190 | 146 (76,8 %) | 44 |
-| Postura (trechos com rótulo de postura) | 170 | 131 (77,1 %) | 35 |
+| Postura (trechos com rótulo de postura) | 170 | 147 (86,5 %) | 19 retirados (4 ambíguos mantidos) |
 | Presença de pessoa | 191 | 191 | 0 |
 
-Correções: 42 recortes movidos para a pasta correta e 35 retirados (15 trechos), o que levou a base de 405 para 370 recortes. A conferência atribuiu ainda a cada recorte o rótulo fino de postura (`postura_observada` no índice: `em_pe`, `sentado`, `deitado` ou `andando`) e os animais em cena (`animais_em_cena`). Nos 30 recortes de `sentado ou em pé`, o animal está em pé em 28 e sentado em 2.
+Correções: 42 recortes movidos para a pasta correta e 35 retirados (19 trechos, 15 deles por completo), o que levou a base de 405 para 370 recortes. A conferência atribuiu ainda a cada recorte o rótulo fino de postura (`postura_observada` no índice: `em_pe`, `sentado`, `deitado` ou `andando`) e os animais em cena (`animais_em_cena`). Nos 30 recortes de `sentado ou em pé`, o animal está em pé em 28 e sentado em 2.
 
 Os erros encontrados têm quatro origens: trocas de espécie entre o gato branco e um dos cães nos trechos de animal andando (16), gato deitado na borda inferior não contado em trechos rotulados "só cachorro" (9), trechos "cão e gato" sem gato (8) ou sem cão (8), e trechos de "andando" em que nenhum animal se desloca (o animal levanta e gira no lugar, ou ambos estão deitados).
 

@@ -103,10 +103,10 @@ Os 191 trechos distintos da versão 1.0.0 (405 arquivos) foram conferidos visual
 | Dimensão | Trechos conferidos | Corretos | Corrigidos ou retirados |
 |---|---:|---:|---:|
 | Espécie (presença e espécie do animal rotulado) | 190 | 146 (76,8 %) | 44 |
-| Postura (nos 170 trechos com rótulo de postura) | 170 | 131 (77,1 %) | 35 (4 ambíguos mantidos) |
+| Postura (nos 170 trechos com rótulo de postura) | 170 | 147 (86,5 %) | 19 retirados (4 ambíguos mantidos) |
 | Presença de pessoa | 191 | 191 | 0 |
 
-Os erros de espécie têm quatro origens: 16 trechos de animal andando em que a espécie atribuída era a do outro animal (o gato branco registrado como cão, ou um dos cães registrado como gato), 9 trechos de "só cachorro" com um gato deitado na borda inferior do quadro, 8 trechos de "cão e gato" sem gato na cena e 8 trechos de "cão e gato" sem cão na cena. Os erros de postura são, quase todos, trechos de "andando" em que nenhum animal se desloca: o animal levanta, gira no lugar e volta a deitar, ou os dois animais estão deitados. Correções aplicadas: 42 recortes movidos para a pasta correta (9 de `01` para `03`, 8 de `03` para `01`, 8 de `03` para `02`, 8 de `09` para `12`, 8 de `12` para `09`, 1 de `07` para `10`) e 35 recortes retirados (17 de `06`, 13 de `09`, 5 de `12`), de 15 trechos. Os recortes retirados não fazem parte da versão 1.1.0.
+Os erros de espécie têm quatro origens: 16 trechos de animal andando em que a espécie atribuída era a do outro animal (o gato branco registrado como cão, ou um dos cães registrado como gato), 9 trechos de "só cachorro" com um gato deitado na borda inferior do quadro, 8 trechos de "cão e gato" sem gato na cena e 8 trechos de "cão e gato" sem cão na cena. Os erros de postura são, quase todos, trechos de "andando" em que nenhum animal se desloca: o animal levanta, gira no lugar e volta a deitar, ou os dois animais estão deitados. Correções aplicadas: 42 recortes movidos para a pasta correta (9 de `01` para `03`, 8 de `03` para `01`, 8 de `03` para `02`, 8 de `09` para `12`, 8 de `12` para `09`, 1 de `07` para `10`) e 35 recortes retirados (17 de `06`, 13 de `09`, 5 de `12`), de 19 trechos, 15 deles retirados por completo. Os recortes retirados não fazem parte da versão 1.1.0.
 
 A conferência também atribuiu a cada trecho o rótulo fino de postura (`postura_observada` no índice). Nos 30 recortes de `sentado ou em pé`, o animal está em pé em 28 e sentado em 2, o que confirma que a junção das duas posturas se deve ao número pequeno de exemplos de animal sentado.
 
