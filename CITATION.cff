@@ -2,17 +2,18 @@ cff-version: 1.2.0
 message: "Ao usar esta base, cite conforme abaixo."
 title: "Base de vídeo anotada de comportamento de animais domésticos em ambiente residencial"
 abstract: >-
-  Conjunto de 405 recortes de vídeo de dois cães e dois gatos em uma
+  Conjunto de 370 recortes de vídeo de dois cães e dois gatos em uma
   residência brasileira, captados por câmera IP fixa no alto do cômodo, em vista oblíqua, em resolução
-  1280x720 e rotulados por espécie e por postura, totalizando 63,7
+  1280x720 e rotulados por espécie e por postura, totalizando 60,4
   minutos. Derivado de 145 gravações originais, das quais foram excluídas
-  integralmente todas as que contêm pessoas. Os rótulos foram atribuídos
+  integralmente todas as que contêm pessoas. Os rótulos de postura foram atribuídos
   por inspeção visual sobre 42 situações representativas, obtidas por um
   reprocessamento independente de 10.758 quadros, de modo a não derivarem
-  do registro automático que a base permite avaliar.
+  do registro automático que a base permite avaliar; na versão 1.1.0 todos os
+  recortes foram conferidos um a um e receberam o rótulo fino de postura.
 type: dataset
-version: 1.0.0
-date-released: 2026-12-07
+version: 1.1.0
+date-released: 2026-12-09
 license: CC-BY-4.0
 authors:
   - family-names: "Cacho de Oliveira"
