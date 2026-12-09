@@ -63,7 +63,7 @@ Dois quadros (`parado_dog_13` e `movimento_cat_03`) continham pessoas e não sã
 
 ## Registros
 
-Um arquivo `recording_N.txt` (CSV) por gravação, com uma linha a cada 0,5 s por animal detectado. Colunas: `timestamp` (época Unix), `datetime`, `class` (`dog` ou `cat`), `confidence`, `x1, y1, x2, y2` (caixa no quadro de 1280 × 720), `window_x1 … window_y2` (a mesma caixa na janela de 640 × 360), `interaction_object` (`sofa`, `bed` ou vazio), `interaction_label` (por exemplo `dog_on_sofa`), `action` (`still`, `lying`, `moving`, `moving_slow`, `crouching`) e `verdict` (`permitido`, `proibido` ou vazio). `recording_1.txt` foi gravado por uma versão imediatamente anterior do código e não tem a coluna `action`.
+Um arquivo `recording_N.txt` (CSV) por gravação, com uma linha a cada 0,5 s por animal detectado. Colunas: `timestamp` (época Unix), `datetime`, `class` (`dog` ou `cat`), `confidence`, `x1, y1, x2, y2` (caixa no quadro de 1280 × 720), `window_x1 … window_y2` (a mesma caixa na janela de 640 × 360), `interaction_object` (`sofa`, `bed` ou vazio), `interaction_label` (por exemplo `dog_on_sofa`), `action` (`still`, `lying`, `moving`, `moving_slow`, `crouching`) e `verdict` (`permitido`, `proibido` ou vazio). `recording_1.txt` foi gravado por uma versão imediatamente anterior do código e não tem a coluna `verdict`.
 
 Os registros são os da versão original do sistema, anterior aos ajustes descritos na monografia, e carregam a anomalia no descritor de movimento ali diagnosticada. Os 32 vídeos excluídos por conter pessoas também têm registro, porque o registro contém apenas coordenadas e rótulos; esses registros não têm vídeo correspondente na base.
 
