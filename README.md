@@ -142,7 +142,7 @@ Os dados estão sob licença [Creative Commons Atribuição 4.0 Internacional (C
 
 ## Como citar
 
-Versão 1.1.0 (rótulos conferidos um a um). A versão 1.0.0 tem o DOI [10.5281/zenodo.24912227](https://doi.org/10.5281/zenodo.24912227); o DOI da versão 1.1.0 é atribuído pelo Zenodo na publicação da release.
+Versão 1.1.0 (rótulos conferidos um a um), DOI [10.5281/zenodo.25018516](https://doi.org/10.5281/zenodo.25018516). A versão 1.0.0, anterior à conferência, tem o DOI [10.5281/zenodo.24912227](https://doi.org/10.5281/zenodo.24912227).
 
 ```bibtex
 @dataset{oliveira2026base,
@@ -152,7 +152,7 @@ Versão 1.1.0 (rótulos conferidos um a um). A versão 1.0.0 tem o DOI [10.5281/
   year      = {2026},
   publisher = {Zenodo},
   version   = {1.1.0},
-  doi       = {10.5281/zenodo.24912227},
+  doi       = {10.5281/zenodo.25018516},
   url       = {https://github.com/leticiacacho16-prog/base-comportamento-animais-domesticos}
 }
 ```
